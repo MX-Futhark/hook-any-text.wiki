@@ -1,3 +1,3 @@
-Welcome to the hook-any-text wiki!
+Welcome to the Hook Any Text wiki!
 
 TODO
