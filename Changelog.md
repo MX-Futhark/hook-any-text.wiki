@@ -7,3 +7,4 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 0.1.0 - 2014-05-31
 - Added support for games using Shift-JIS.
+- Added debug mode.
