@@ -1,6 +1,6 @@
-Keep in mind that HAT is not a standalone programbut a plugin for Cheat Engine. In other words, the first step is to download and install [Cheat Engine](http://www.cheatengine.org/).
+Keep in mind that HAT is not a standalone programbut a plugin for Cheat Engine. In other words, the first step is to download and install [Cheat Engine](http://www.cheatengine.org/) (version 6.2 or over).
 
-Then, if it's not already done, download and install [Java](https://java.com/download/).
+Then, if it's not already done, download and install [Java](https://java.com/download/) (version 7 or over).
 
 You might want to make sure Java has been added to your PATH environment variable: Win+Pause > Advanced system settings > Envirionment variables > User variables > PATH. There should be something like "C:\ProgramData\Oracle\Java\javapath" in it. 
 
