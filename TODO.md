@@ -1,3 +1,5 @@
+# Major features:
+
  - [x] Shift-JIS Support
  - [ ] UTF-16 Support
  - [ ] Encoding detection
