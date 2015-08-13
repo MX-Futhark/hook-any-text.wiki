@@ -11,4 +11,5 @@ You will find here all the information you need about Hook Any Text.
 ## Developer section
  * [[List of features to implement in the future|TODO]]
  * [[Lastest features|Changelog]]
+ * [[Philosophy of the project|Philosophy]]
 
