@@ -4,3 +4,4 @@ game/engine|alternative/solution
 ----|--------
 KiriKiri engine|Use ITH
 Unity engine|
+Games using proprietary character encodings (i.e. Pokemon)|
