@@ -3,7 +3,7 @@ Before starting, if what you are going to read reminds you of [this tutorial ](h
 If you are using HAT for the first time on a game, let the following steps guide you:
 
 1. Start your game, or start your emulator, then your game.
-2. Start Cheat Engine. If you want to hook the text of an amulated games, chances are you will need to enable memory mapping: Edit > Settings > Scan Settings > Check "MEM_MAPPED". This is not necessary for JPCSP, but it is for PPSSPP, for example.
+2. Start Cheat Engine. If you want to hook the text of an emulated games, chances are you will need to enable memory mapping: Edit > Settings > Scan Settings > Check "MEM_MAPPED". This is not necessary for JPCSP, but it is for PPSSPP, for example.
 3. Open the process corresponding to your game or emulator: File > Open Process, or click the blinking button.
 4. Play the game until someone starts to speak, or until narration text appears.
 5. Write the Japanese line (or part of it) you see on screen somewhere. Try to make it as long as possible to make Step 8 easier, and make sure there are no errors. If you have no idea how to Japanese, either: 
