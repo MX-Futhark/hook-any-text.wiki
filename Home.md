@@ -11,6 +11,7 @@ You will find here all the information you need about Hook Any Text.
 
 ## Developer section
  * [[List of features to implement in the future|TODO]]
- * [[Lastest features|Changelog]]
+ * [Lastest features](https://github.com/MX-Futhark/hook-any-text/blob/master/CHANGELOG.md)
  * [[Philosophy of the project|Philosophy]]
+ * [Getting started on participating to the project](https://github.com/MX-Futhark/hook-any-text/blob/master/README.md)
 
