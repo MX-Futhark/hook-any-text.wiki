@@ -18,11 +18,15 @@ local STRICTNESS = 20
 ```
 The new value may be negative.
 
-#### Weird text shows up in the middle of the dialog.
+#### Weird text shows up in the before or after of the dialog.
 
 The issue is the opposite of the above. Increase the strictness.
 
-#### The dialog is sometimes replaced by a bunch of incomprehensible characters.
+#### Weird text shows up in the middle of the dialog.
+
+These characters are formatting information used by the game. Currently (v0.4.0), HAT does not remove formatting information. User-made pattern replacement will be added in a later version in order to solve this problem.
+
+#### The dialog is sometimes entirely replaced by a bunch of incomprehensible characters.
 
 The encoding detection may have failed. Currently (v0.4.0), HAT does not require the user to inform it of the encoding used by the game, and proceeds to detecting the right encoding by itself. The method is not flawless, though, and you might want to fix the encoding while playing. Open selectionConverter.lua in a text editor in administrator mode, and change the content of the string in the following line:
 ```
