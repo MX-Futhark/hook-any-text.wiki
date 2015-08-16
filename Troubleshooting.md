@@ -5,7 +5,6 @@ This behaviour will be fixed as soon as possible, but keep in mind that HAT is s
  * The other easy way: use an optical character recognition system. Take a screenshot of the line you want to use, crop it, and feed it to an OCR. [This one](http://maggie.ocrgrid.org/nhocr/) is free and works pretty well, provided the character are well defined.
  * The hard way: try to copy a sequence of hiragana visually using a [virtual keyboard](http://www.lexilogos.com/keyboard/hiragana.htm). Be careful, some of these characters are pretty similar to one another.
 
-
 #### I followed the user manual perfectly, and I can't seem to find a good address.
 
 Your game might not yet be supported by HAT. You might have better chance with a different text hooker. All games known not to work with HAT are listed [[here|Unsupported-games]].
@@ -18,11 +17,11 @@ local STRICTNESS = 20
 ```
 The new value may be negative.
 
-#### Weird text shows up in the before or after of the dialog.
+#### Weird characters show up before or after of the dialog.
 
 The issue is the opposite of the above. Increase the strictness.
 
-#### Weird text shows up in the middle of the dialog.
+#### Weird characters show up in the middle of the dialog.
 
 These characters are formatting information used by the game. Currently (v0.4.0), HAT does not remove formatting information. User-made pattern replacement will be added in a later version in order to solve this problem.
 
