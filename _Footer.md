@@ -1,0 +1,1 @@
+[Go back to the Home page of the wiki.](https://github.com/MX-Futhark/hook-any-text/wiki)
