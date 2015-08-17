@@ -1,6 +1,6 @@
 Before starting, if what you are going to read reminds you of [this tutorial ](http://heartnokuni.livejournal.com/70323.html), it's normal. HAT is basically a tool that automates some parts of the manual text hooking workaround described there.
 
-If you are using HAT for the first time on a game, let the following steps guide you:
+If you are using HAT for the first time on a game, let the following steps guide you. And if you don't like to read, try to follow the steps by watching [the demo](https://mx-futhark.github.io/hook-any-text/demos/demo01/presentation.html).
 
 1. Start your game, or start your emulator, then your game.
 2. Start Cheat Engine. If you want to hook the text of an emulated games, chances are you will need to enable memory mapping: Edit > Settings > Scan Settings > Check "MEM_MAPPED". This is not necessary for JPCSP, but it is for PPSSPP, for example.  
