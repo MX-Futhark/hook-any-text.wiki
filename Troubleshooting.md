@@ -36,3 +36,7 @@ Valid values for the ENCODING variable are:
  * "-utf16-le" for UTF-16 little endian.
  * "-utf16-be" for UTF-16 big endian.
  * "-utf8" for UTF-8.
+
+#### Cmd.exe shows up when I open Cheat Engine with HAT is installed, and HAT stops working if I close it
+
+This behaviour will be fixed in a later version.
