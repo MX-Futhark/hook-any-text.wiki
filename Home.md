@@ -1,6 +1,6 @@
 # ![HAT logo](http://mx-futhark.github.io/hook-any-text/images/logo/HookAnyText_small.png) Welcome to the HAT wiki!
 
-You will find here all the information you need about Hook Any Text.
+You will find here all the information you need about Hook Any Text. Please note that all information is only valid for the latest release of the project.
 
 ## User section
  * [[What is HAT for?|What-is-HAT-for?]]
