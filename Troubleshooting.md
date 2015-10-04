@@ -11,10 +11,7 @@ Your game might not yet be supported by HAT. You might have better chance with a
 
 #### Some dialog seems not to be recognized by HAT.
 
-HAT uses a parameter called "strictness" which defines at which point a string is considered garbage. Currently (v0.4.0), the default value is 20, but you can change it by opening selectionConverter.lua in a text editor in administrator mode, and decrease the value at the end of the following line:
-```
-local STRICTNESS = 20
-```
+HAT uses a parameter called "strictness" which defines at which point a string is considered garbage. Currently (v0.6.0), the default value is 20, but you can change it here: Tools > Options > Convert.  
 The new value may be negative.
 
 #### Weird characters show up before or after of the dialog.
@@ -23,20 +20,16 @@ The issue is the opposite of the above. Increase the strictness.
 
 #### Weird characters show up in the middle of the dialog.
 
-These characters are formatting information used by the game. Currently (v0.4.0), HAT does not remove formatting information. User-made pattern replacement will be added in a later version in order to solve this problem.
+These characters are formatting information used by the game. Currently (v0.6.0), HAT does not remove formatting information. User-made pattern replacement will be added in a later version in order to solve this problem.
 
 #### The dialog is sometimes entirely replaced by a bunch of incomprehensible characters.
 
-The encoding detection may have failed. Currently (v0.4.0), HAT does not require the user to inform it of the encoding used by the game, and proceeds to detecting the right encoding by itself. The method is not flawless, though, and you might want to fix the encoding while playing. Open selectionConverter.lua in a text editor in administrator mode, and change the content of the string in the following line:
-```
-local ENCODING = "-detect-enc"
-```
-Valid values for the ENCODING variable are:
- * "-sjis" for Shift JIS. This is the most likely one. If it doesn't work, try the other ones below.
- * "-utf16-le" for UTF-16 little endian.
- * "-utf16-be" for UTF-16 big endian.
- * "-utf8" for UTF-8.
+The encoding detection may have failed. Currently (v0.6.0), HAT does not require the user to inform it of the encoding used by the game, and proceeds to detecting the right encoding by itself. The method is not flawless, though, and you might want to fix the encoding while playing. Open  Tools > Options > Convert and change the value of the line called "charset".
 
 #### Cmd.exe shows up when I open Cheat Engine with HAT is installed, and HAT stops working if I close it
 
 This behaviour will be fixed in a later version.
+
+#### There delay before a line is recognized is too long to my tastes.
+
+You can fiddle with the values contained in Tools > Options > Memory, but I don't recommend it. These values are pretty interdependent. The easiest way to achieve what you want is to choose the "basic" strategy, but you will probably see the line being constructed piece by piece, meaning that the line history will be polluted with incomplete lines. 
