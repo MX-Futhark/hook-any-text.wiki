@@ -3,5 +3,5 @@ The basic method decribed in the [[user manual|User-manual]] is not always enoug
 game/engine|cause|alternative/solution
 ----|----|----
 KiriKiri engine|Non-fixed dialog string|Use ITH
-Unity engine|Non-fixed dialog string, anti-hack mecanism|
+Unity engine|Non-fixed dialog string, anti-hack mecanism|Wait for the OCR feature
 Games using proprietary character encoding (ex: Pokémon)|No way to implement every encoding ever created|Wait for the OCR feature
