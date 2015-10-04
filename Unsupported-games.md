@@ -4,4 +4,4 @@ game/engine|cause|alternative/solution
 ----|----|----
 KiriKiri engine|Non-fixed dialog string|Use ITH
 Unity engine|Non-fixed dialog string, anti-hack mecanism|
-Pokemon games|Proprietary character encoding|
+Games using proprietary character encoding (ex: Pokémon)|No way to implement every encoding ever created|Wait for the OCR feature
