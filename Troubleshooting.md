@@ -11,7 +11,7 @@ Your game might not yet be supported by HAT. You might have better chance with a
 
 #### Some dialog seems not to be recognized by HAT.
 
-HAT uses a parameter called "strictness" which defines at which point a string is considered garbage. Currently (v0.6.0), the default value is 20, but you can change it here: Tools > Options > Convert.  
+HAT uses a parameter called "strictness" which defines at which point a string is considered garbage. Currently (v0.7.0), the default value is 50, but you can change it here: Tools > Options > Convert.  
 The new value may be negative.
 
 #### Weird characters show up before or after of the dialog.
@@ -20,11 +20,11 @@ The issue is the opposite of the above. Increase the strictness.
 
 #### Weird characters show up in the middle of the dialog.
 
-These characters are formatting information used by the game. Currently (v0.6.0), HAT does not remove formatting information. User-made pattern replacement will be added in a later version in order to solve this problem.
+These characters are formatting information used by the game. You can remove them on a game-by-game basis using [[pattern replacements|Pattern-replacements]].
 
 #### The dialog is sometimes entirely replaced by a bunch of incomprehensible characters.
 
-The encoding detection may have failed. Currently (v0.6.0), HAT does not require the user to inform it of the encoding used by the game, and proceeds to detecting the right encoding by itself. The method is not flawless, though, and you might want to fix the encoding while playing. Open  Tools > Options > Convert and change the value of the line called "charset".
+The encoding detection may have failed. Currently (v0.7.0), HAT does not require the user to inform it of the encoding used by the game, and proceeds to detecting the right encoding by itself. The method is not flawless, though, and you might want to fix the encoding while playing. Open  Tools > Options > Convert and change the value of the line called "charset".
 
 #### Cmd.exe shows up when I open Cheat Engine with HAT is installed, and HAT stops working if I close it
 
