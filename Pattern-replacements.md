@@ -31,4 +31,8 @@ There are three types of replacements: STR2STR (which stands for string to strin
 
 HEX2HEX makes it possible to replace hexadecimal patterns by another hexadecimal sequence. It's useful when formatting information have no legible equivalent.  
 
-HEX2STR makes it possible to force HAT to interpret a given hexadecimal sequence as a specific string. It can be used to replace hard-coded hexadecimal sequences that represent a string specific to a game but not in the encoding used by the game.
+HEX2STR makes it possible to force HAT to interpret a given hexadecimal sequence as a specific string. It can be used to replace hard-coded hexadecimal sequences that represent a string specific to a game but not in the encoding used by the game. For example, in Fate/Extra, 8745 represents the "!?" single character (Unicode: \u2049) which does not exist in Shift-JIS. This case is treated as follows:  
+
+sequence|replacement|escape|regex|type
+---|---|---|---|---
+8745|\u2049|X| |HEX2STR
