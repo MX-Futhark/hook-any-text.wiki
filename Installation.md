@@ -1,4 +1,4 @@
-Keep in mind that HAT is not a standalone program, but a plugin for Cheat Engine. In other words, the first step is to download and install [Cheat Engine](http://www.cheatengine.org/) (version 6.2 or over).
+Keep in mind that HAT is not a standalone program, but a plugin for Cheat Engine. In other words, the first step is to download and install [Cheat Engine](http://www.cheatengine.org/) (version 6.2 or over; 6.5.1 is recommended for HAT 0.8.0).
 
 Then, if it's not already done, download and install [Java](https://java.com/download/) (version 7 or over).
 
