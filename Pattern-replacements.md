@@ -16,10 +16,10 @@ Character escaping is activated when the checkbox in the "escape" column is chec
 
 character|escaped version
 ---|---
-tab|\t
-line break|\n
-antislash|\\
-unicode character|\uXXXX where XXXX is the codepoint of the character in hexadecimal
+tab|\\t
+line break|\\n
+antislash|\\\\
+unicode character|\\uXXXX where XXXX is the codepoint of the character in hexadecimal
 
 ### Regular expressions
 
