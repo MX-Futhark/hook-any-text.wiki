@@ -7,6 +7,7 @@ You will find here all the information you need about Hook Any Text. Please note
  * [[Download|Download]]
  * [[Installation|Installation]]
  * [[User manual|User-Manual]]
+   - [[Pattern replacements|Pattern-replacements]]
  * [[Troubleshooting|Troubleshooting]]
 
 ## Developer section
