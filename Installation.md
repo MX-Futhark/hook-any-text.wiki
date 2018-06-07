@@ -1,7 +1,7 @@
 Please be mindful that the installation of Hook Any Text (HAT) is not user friendly at the time of writing and you'll need some technical knowledge of your system in order to install it. If you know what you're doing, you may skim or skip over the installing dependencies section.
 
 ### Dependencies:
-  * [Cheat Engine](http://www.cheatengine.org/) (version 6.2+; 6.5.1+ is recommended for HAT 0.8.0+)
+  * [Cheat Engine](http://www.cheatengine.org/) (version 6.7+ is recommended for HAT 0.9.0+)
   * [Java](https://java.com/download/) (version 7+)
     * At the time of writing [OpenJDK 10](http://jdk.java.net/10/) works as well.
 
