@@ -1,1 +1,1 @@
-Download the lastest version of Hook Any Text [here](http://mx-futhark.github.io/hook-any-text/).
+Download the latest version of Hook Any Text [here](http://mx-futhark.github.io/hook-any-text/).
