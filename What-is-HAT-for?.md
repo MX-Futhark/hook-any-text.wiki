@@ -1,4 +1,4 @@
-If you stumbled upon this page, you probably already know what you're going to you Hook Any Text for. If you don't, HAT is a tool to extract the text from japanese games, mainly visual novels.
+If you stumbled upon this page, you probably already know what you're going to use Hook Any Text for. If you don't, HAT is a tool to extract the text from japanese games, mainly visual novels.
 
 
 **What's the point?**
